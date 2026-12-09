@@ -1,0 +1,319 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #253249;
+  background: white;
+}
+
+a {
+  text-decoration: none;
+  font: inherit;
+}
+
+button {
+  font: inherit;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+/* =========================================
+   2. NAVEGACIÓN (NAVBAR)
+   ========================================= */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 7%;
+  background: white;
+  box-shadow: 0 2px 12px #00000012;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+}
+
+.logo {
+  color: #1751ac;
+  font-weight: bold;
+  font-size: 25px;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 26px;
+}
+
+.navbar nav a {
+  color: #394860;
+}
+
+.navbar nav a:hover {
+  color: #1762d2;
+}
+
+/* Botones principales (Carrito y Agregar) */
+.carrito, .producto button, .btn-principal {
+  border: 0;
+  background: #1762d2;
+  color: white;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-weight: bold;
+}
+
+.carrito:hover, .producto button:hover, .btn-principal:hover {
+  background: #104aab;
+}
+
+/* =========================================
+   3. PORTADA (HERO)
+   ========================================= */
+.hero {
+  background: linear-gradient(115deg, #eef5ff, #ffffff);
+  min-height: 460px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 70px 9%;
+}
+
+.hero-texto {
+  max-width: 620px;
+}
+
+.etiqueta {
+  color: #1762d2;
+  font-weight: bold;
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.hero h1, .seccion h2 {
+  color: #172b4d;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 5vw, 58px);
+  line-height: 1.15;
+  margin: 18px 0;
+}
+
+.hero p {
+  line-height: 1.8;
+  color: #66758d;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero-icono {
+  font-size: 220px;
+}
+
+.btn-principal {
+  display: inline-block;
+  padding: 15px 25px;
+}
+
+/* =========================================
+   4. SECCIONES Y CATEGORÍAS
+   ========================================= */
+.seccion {
+  padding: 70px 8%;
+  scroll-margin-top: 90px;
+}
+
+.seccion h2 {
+  font-size: 30px;
+  text-align: center;
+  margin: 0;
+}
+
+.descripcion {
+  text-align: center;
+  color: #7b8797;
+  margin: 14px 0 40px;
+}
+
+.categorias {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.categoria {
+  text-align: center;
+  border: 1px solid #e2e7f0;
+  padding: 35px 20px;
+  border-radius: 12px;
+  color: #253249;
+  background: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.categoria:hover, .producto:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #00000010;
+}
+
+.categoria span {
+  font-size: 65px;
+}
+
+.categoria p {
+  color: #1762d2;
+}
+
+/* =========================================
+   5. PRODUCTOS
+   ========================================= */
+.fondo-gris {
+  background: #f5f7fb;
+}
+
+.filtros {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.filtros button {
+  padding: 10px 18px;
+  border: 1px solid #d4deef;
+  background: white;
+  color: #34435d;
+  border-radius: 25px;
+}
+
+.filtros button.activo {
+  background: #1762d2;
+  color: white;
+  border-color: #1762d2;
+}
+
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.producto {
+  background: white;
+  border: 1px solid #e5eaf2;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.producto-imagen {
+  height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #eaf1fb;
+  font-size: 90px;
+}
+
+.producto-info {
+  padding: 20px;
+}
+
+.producto-info small {
+  color: #1762d2;
+}
+
+.producto-info h3 {
+  min-height: 44px;
+}
+
+.precio {
+  color: #163f87;
+  font-size: 23px;
+  font-weight: bold;
+}
+
+.producto button {
+  width: 100%;
+}
+
+/* =========================================
+   6. FOOTER Y CONTACTO
+   ========================================= */
+.contacto {
+  background: #eaf2ff;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.contacto p {
+  color: #65758a;
+  margin-bottom: 30px;
+}
+
+footer {
+  padding: 35px 20px;
+  text-align: center;
+  background: #172742;
+  color: white;
+}
+
+footer p {
+  color: #c1cbda;
+}
+
+/* =========================================
+   7. DISEÑO RESPONSIVO (MÓVILES)
+   ========================================= */
+@media (max-width: 950px) {
+  .productos-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .hero-icono {
+    font-size: 135px;
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 15px;
+  }
+  
+  .navbar nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 25px;
+    padding: 55px 7%;
+  }
+
+  .hero-icono {
+    font-size: 130px;
+  }
+
+  .categorias, .productos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .seccion {
+    padding: 55px 6%;
+  }
+}
