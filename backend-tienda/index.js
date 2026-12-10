@@ -20,8 +20,8 @@ const swaggerSpec = {
   },
   servers: [
     {
-      url: 'http://localhost:3001',
-      description: 'Servidor Local de Desarrollo'
+      url: '/',
+      description: 'Servidor Activo (Producción / Local)'
     }
   ],
   paths: {
@@ -92,8 +92,7 @@ try {
 app.use('/productos', productoRutas);
 app.use('/usuarios', usuarioRutas);
 
-const PORT = 3001;
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, () => {
-  console.log(`Servidor backend escuchando en http://localhost:${PORT}`);
-  console.log(`Documentación de Swagger lista en http://localhost:${PORT}/api-docs`);
+  console.log(`Servidor backend escuchando en el puerto ${PORT}`);
 });
