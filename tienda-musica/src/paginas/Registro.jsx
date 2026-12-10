@@ -3,7 +3,7 @@ import { useNavigate, Link } from 'react-router-dom';
 import axios from 'axios';
 import './login.css';
 
-const API_REGISTRO = 'http://localhost:3001/usuarios/registro';
+const API_REGISTRO = 'https://musicstore-backend-ra9i.onrender.com/usuarios/registro';
 
 const Registro = () => {
   const [nombre, setNombre] = useState('');

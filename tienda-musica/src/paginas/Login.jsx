@@ -5,7 +5,7 @@ import ReCAPTCHA from 'react-google-recaptcha'; // Punto 10: Integración de CAP
 import './login.css';
 
 // Endpoint del Backend Node.js
-const API_URL = 'http://localhost:3001/usuarios/login';
+const API_URL = 'https://musicstore-backend-ra9i.onrender.com/usuarios/login';
 
 const Login = () => {
   const [email, setEmail] = useState('');

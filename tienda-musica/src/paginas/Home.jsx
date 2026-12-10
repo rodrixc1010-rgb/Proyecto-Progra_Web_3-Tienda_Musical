@@ -23,7 +23,7 @@ const Home = ({ agregarCarrito }) => {
   // Petición al Backend usando Axios (Estilo de las diapositivas del licenciado)
   const obtenerProductos = async () => {
     try {
-      const respuesta = await axios.get("http://localhost:3001/productos");
+      const respuesta = await axios.get("https://musicstore-backend-ra9i.onrender.com/productos");
       setProductos(respuesta.data);
     } catch (error) {
       console.error("Error al obtener los productos desde MySQL:", error);

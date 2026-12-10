@@ -4,8 +4,8 @@ import axios from 'axios';
 import './PanelControl.css';
 
 // Endpoints del Backend Node.js
-const API_URL = 'http://localhost:3001/productos';
-const API_LOGOUT = 'http://localhost:3001/usuarios/logout';
+const API_URL = 'https://musicstore-backend-ra9i.onrender.com/productos';
+const API_LOGOUT = 'https://musicstore-backend-ra9i.onrender.com/usuarios/logout';
 
 const PanelControl = () => {
   const navigate = useNavigate();
